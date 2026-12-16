@@ -1,0 +1,30 @@
+name = "Harry"
+print(len(name))
+print(name.endswith("rry"))
+print(name.startswith("har"))
+c = "saniya"
+print(c.capitalize())
+word = "python programming"
+
+print("Original String:", word)
+
+print("1. upper():", word.upper())
+print("2. lower():", word.lower())
+print("3. title():", word.title())
+print("4. capitalize():", word.capitalize())
+print("5. swapcase():", word.swapcase())
+print("6. count():", word.count("m"))
+print("7. find():", word.find("program"))
+print("8. index():", word.index("python"))
+print("9. replace():", word.replace("python", "Java"))
+print("10. startswith():", word.startswith("python"))
+print("11. endswith():", word.endswith("programming"))
+print("12. isalpha():", word.isalpha())
+print("13. isalnum():", word.isalnum())
+print("14. islower():", word.islower())
+print("15. isupper():", word.isupper())
+print("16. istitle():", word.istitle())
+print("17. strip():", word.strip())
+print("18. split():", word.split())
+print("19. join():", "-".join(word.split()))
+print("20. center():", word.center(30, "*"))

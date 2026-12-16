@@ -16,7 +16,7 @@ print(r)
 var = input()
 print(type(var))
 
-#kuch bhi likho type will be str but by  typecasting  u can convert the datatype
+#kuch bhi likho type will be str  but by  typecasting  u can convert the datatype
 
 #Use comparison operator to find out whether ‘a’ given variable is greater than ‘b’ or not.
 # Take a = 34 and b = 80
@@ -33,5 +33,5 @@ print(avg)
 
 # Write a python program to calculate the square of a number entered by the user.
 o =  int(input("number to sqaure --"))
-sq = o*o
+sq = o**2 
 print(sq)
